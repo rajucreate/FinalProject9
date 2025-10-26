@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Review Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { display: block; margin: 10px 0; padding: 5px; }
+    button { padding: 5px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Submit Review</h2>
+  <input type="text" id="reviewInput" placeholder="Your review">
+  <button id="submitBtn">Submit Review</button>
+
+  <script>
+    const reviewInput = document.getElementById('reviewInput');
+    const submitBtn = document.getElementById('submitBtn');
+
+    submitBtn.addEventListener('click', function() {
+      alert("Review Submitted!");
+      reviewInput.disabled = true;
+      submitBtn.disabled = true;
+    });
+  </script>
+</body>
+</html>
+                                                

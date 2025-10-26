@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Notification</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .notification { border: 1px solid green; background: #e0ffe0; padding: 10px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Notification</h2>
+  <div id="notification" class="notification"></div>
+
+  <script>
+    window.onload = function() {
+      const notification = document.getElementById('notification');
+      notification.textContent = "You have an upcoming appointment tomorrow at 10 AM.";
+    };
+  </script>
+</body>
+</html>

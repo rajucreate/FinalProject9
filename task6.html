@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Form Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { display: block; margin: 10px 0; padding: 5px; }
+    button { padding: 5px 10px; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h2>Login</h2>
+  <form id="loginForm">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button type="submit">Login</button>
+  </form>
+  <p class="error" id="errorMsg"></p>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    const errorMsg = document.getElementById('errorMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      if (email === 'user@example.com' && password === '1234') {
+        errorMsg.textContent = '';
+        alert('Login Successful!');
+      } else {
+        errorMsg.textContent = 'Invalid credentials!';
+      }
+    });
+  </script>
+</body>
+</html>

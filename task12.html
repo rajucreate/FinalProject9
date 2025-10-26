@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Review Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input, textarea { display: block; margin: 10px 0; padding: 5px; width: 300px; }
+    select { display: block; margin: 10px 0; padding: 5px; }
+    button { padding: 5px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Submit a Review</h2>
+  <form id="reviewForm">
+    <input type="text" placeholder="Your Name" id="name">
+    <textarea placeholder="Your Review" id="review"></textarea>
+    <select id="rating">
+      <option value="">Select Rating</option>
+      <option value="1">1 Star</option>
+      <option value="2">2 Stars</option>
+      <option value="3">3 Stars</option>
+      <option value="4">4 Stars</option>
+      <option value="5">5 Stars</option>
+    </select>
+    <button type="submit">Submit Review</button>
+  </form>
+
+  <script>
+    const form = document.getElementById('reviewForm');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Review Submitted Successfully!");
+    });
+  </script>
+</body>
+</html>

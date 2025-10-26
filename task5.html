@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign-Up Form Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { display: block; margin: 10px 0; padding: 5px; }
+    button { padding: 5px 10px; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h2>Sign Up</h2>
+  <form id="signupForm">
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <button type="submit">Sign Up</button>
+  </form>
+  <p class="error" id="errorMsg"></p>
+
+  <script>
+    const form = document.getElementById('signupForm');
+    const errorMsg = document.getElementById('errorMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      if (!name || !email.includes('@')) {
+        errorMsg.textContent = 'Please enter valid name and email!';
+      } else {
+        errorMsg.textContent = '';
+        alert('Sign-Up Successful!');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Name Change</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input { display: block; margin: 10px 0; padding: 5px; }
+    button { padding: 5px 10px; }
+  </style>
+</head>
+<body>
+  <h2>Edit Profile</h2>
+  <label>Full Name:</label>
+  <input type="text" id="fullname" value="John Doe">
+  <label>Phone Number:</label>
+  <input type="text" id="phone" value="1234567890">
+  <button id="saveBtn">Save Changes</button>
+
+  <script>
+    const saveBtn = document.getElementById('saveBtn');
+    saveBtn.addEventListener('click', function() {
+      const name = document.getElementById('fullname').value;
+      const phone = document.getElementById('phone').value;
+      alert(`Profile Updated:\nName: ${name}\nPhone: ${phone}`);
+    });
+  </script>
+</body>
+</html>
